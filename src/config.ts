@@ -21,8 +21,6 @@ export interface TabConfig {
 /** Bottom tab bar, left to right. Reorder these to reorder the tabs. */
 export const TABS: TabConfig[] = [
   { id: 'cupboard', label: 'Cupboard', title: 'Cupboard', icon: UI.cupboard },
-  // No page title: the physics stage fills the page (see src/toolbox/).
-  { id: 'toolbox', label: 'Toolbox', title: '', icon: UI.toolbox },
   { id: 'grocery', label: 'Groceries', title: 'Groceries', icon: UI.groceries, liveLabel: 'Grocery run', liveIcon: UI.groceryRun },
   { id: 'house', label: 'House', title: 'House', icon: UI.house },
 ]
