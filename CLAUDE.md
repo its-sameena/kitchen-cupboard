@@ -13,6 +13,9 @@ Phone-first PWA (Vite + React + TypeScript) on Supabase. See README.md for setup
 - Toolbox tab (`src/toolbox/`): shared household things on a Matter.js physics stage (lazy-loaded). Data in `toolbox_things` + `toolbox_handovers`; all writes via `add_thing` / `hand_over` / `undo_handover` / `remove_thing` (undo = only the maker of the latest change). Look-and-feel numbers: `TOOLBOX` in `src/toolbox/stage.ts`. The secret playground (`src/playground/`, 5 taps on the top-left logo) reuses the same stage read-only with its own `PLAYGROUND` tuning.
 - Trust model: housemates trust each other. Any connected phone can act as any profile in its kitchen. Don't add per-user auth unless asked.
 
+## Contributors
+If the person you're working with isn't the owner (Saheed), follow `CONTRIBUTING.md`: work on a branch and open a pull request; never push or merge to `main`, never run `supabase db push`, `supabase/reset.sql` or any `supabase ... --remote` command, and never deploy edge functions. Database changes go in a NEW migration file inside the pull request, for the owner to review and apply.
+
 ## Checks
 - `npm run test:db`: runs the migrations in PGlite with RLS and exercises every flow. Update it whenever SQL changes.
 - `npx tsc --noEmit -p .` and `npm run build`.
